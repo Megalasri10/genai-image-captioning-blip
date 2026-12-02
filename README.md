@@ -16,6 +16,8 @@ Load the pretrained BLIP image-captioning model and its processor. The uploaded 
 #### STEP 3:
 Create a Gradio interface with an image-upload component and a text output component. When the user uploads an image, the BLIP model generates a caption, which is displayed in the output box.
 ### PROGRAM:
+## Megala M S
+## 212225040230
 ```
 import torch
 import gradio as gr
@@ -78,6 +80,9 @@ demo.launch(
 
 ### OUTPUT:
 <img width="1177" height="635" alt="image" src="https://github.com/user-attachments/assets/f143e45e-02a7-415f-a4ca-733d43cea3ef" />
+
+<img width="1341" height="120" alt="image" src="https://github.com/user-attachments/assets/e8e1ebd2-7af9-4f54-9f8c-3da4a6e7b0d0" />
+
 
 ### RESULT:
 The prototype image-captioning application was successfully developed using the BLIP pretrained model and Gradio framework. The application accepts an image through the Gradio interface and automatically generates a meaningful textual caption. Thus, the proposed system provides a simple and interactive solution for demonstrating AI-based image captioning.
